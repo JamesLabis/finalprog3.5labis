@@ -1,0 +1,72 @@
+
+body {
+  margin: 20px;
+  background-color: #ebe1db;
+  font-family: 'Montserrat', sans-serif;
+  color: #12111b;
+}
+
+/* Social Icons Container */
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+/* Social Icons Styling */
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: #12111b;
+  fill: none;
+}
+
+/* Horizontal line next to icons */
+.line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #12111b;
+  margin-left: 24px;
+}
+
+/* Name style */
+.description h1 {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 1.5px;
+  margin-bottom: 24px;
+}
+
+/* Description paragraph */
+.description p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-top: 0;
+  max-width: 500px;
+}
+
+/* Underlined link */
+.description a {
+  text-decoration: underline;
+  color: inherit;
+}
+
+/* Navigation menu style */
+.menu {
+  margin-top: 60px;
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 70px;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu a {
+  color: #12111b;
+  text-decoration: none;
+}
